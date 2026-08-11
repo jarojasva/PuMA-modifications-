@@ -2,7 +2,7 @@
 
 ### Summary of modifications made to PuMA
 
-While using PuMA to annotate papillomavirus genomes recovered from metagenomic assemblies, I encountered several edge cases that caused the pipeline to terminate. I made the following modifications to the PuMA script; all were subsequently tested successfully.
+While using PuMA [https://github.com/KVD-lab/puma] to annotate papillomavirus genomes recovered from metagenomic assemblies, I encountered several edge cases that caused the pipeline to terminate. I made the following modifications to the PuMA script; all were subsequently tested successfully.
 
 **1. Handling of reverse-complement genomes when L1 was initially reported as `RC?`**
 
